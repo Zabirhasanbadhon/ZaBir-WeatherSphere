@@ -104,7 +104,7 @@ Refresh Interval	10 minutes
 Forecast Type	Hourly
 Interface Style	Transparent Glassmorphism
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **Zabir Hasan**
 
