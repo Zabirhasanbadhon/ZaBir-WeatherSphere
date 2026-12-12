@@ -108,6 +108,10 @@ Interface Style	Transparent Glassmorphism
 
 ## 👨‍💻 Developer
 
-**Zabir Hasan**
-
-🌐 www.zabirhasan.com
+<p align="center">
+  <b>Zabir Hasan</b>
+  <br />
+  Python Developer | Machine Learning Enthusiast
+  <br />
+  🌐 <a href="https://www.zabirhasan.com">www.zabirhasan.com</a>
+</p>
